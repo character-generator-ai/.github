@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://myanimafup.com/charactergeneratorai/">
-  <img src="https://raw.githubusercontent.com/character-generator-ai/.github/main/character-generator-ai.jpg" alt="Character Generator AI - Unfiltered 2D Creation 2026" width="100%" />
+  <img src="https://raw.githubusercontent.com/character-generator-ai/.github/main/file-image.jpg" alt="Character Generator AI - Unfiltered 2D Creation 2026" width="100%" />
 </a>
 
 <h1>Character Generator AI: The Honest Review</h1>
